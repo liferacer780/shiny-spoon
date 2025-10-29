@@ -1,0 +1,129 @@
+.body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: white;
+}
+
+
+
+.ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  background-color:blue;
+}
+
+li {
+  float: left;
+}
+
+li a {
+  display: block;
+  color: white;
+  text-align: center;
+  padding: 14px 16px;
+  text-decoration: none;
+}
+
+li a:hover {
+  background-color: #111;
+}
+.section1{
+   background-color: blue;
+   margin: 5%;
+    display: flex;
+    flex-wrap: wrap;
+    padding: 10px;
+    flex-direction: row
+    
+    
+}
+.div1{
+     background-color:white;
+        padding: 5px;
+        margin: 20px;
+          width: 21%;
+          height: 20%
+}
+.div2{
+    background-color:white;
+        padding: 5px;
+        margin: 20px;
+         width: 21%;
+         height: 20%;
+}
+.div3{
+    background-color:white;
+        padding: 5px;
+        margin: 20px;
+          width: 21%;
+          height: 20%;
+
+}
+.div4{
+    background-color:white;
+        padding: 5px;
+        margin: 20px;
+         width: 21%;
+         height: 20%;
+}
+.container{
+   background-color: blue;
+    border-radius: 10px;
+    padding: 20px;
+    justify-content: center;
+    align-items: center;
+    border-radius: 10px;
+    
+}
+
+input{
+    /* border-radius: 10px; */
+    padding: 20px;
+    margin: 10px;
+    width: 40%;
+    border-radius: 10px;
+}
+button{
+    color: white;
+    padding: 14px 20px;
+    margin: 8px 0;
+    border: none;
+    cursor: pointer;
+    width: 100%;
+    border-radius: 10px;
+    
+}
+.cancelbtn{
+    background-color: red;
+    color: white;
+    padding: 14px 20px;
+    margin: 8px 0;
+    border: none;
+    cursor: pointer;
+    width: 10%;
+    border-radius: 10px;
+    margin-right: 1000px;
+    
+}
+.input {
+  padding: 12px 20px;
+margin-left: 180px;
+  display: inline-block;
+  border: 3px solid blue;
+  box-sizing: content-box;
+  border-radius: 10px;
+  width: 60%;
+  border-radius: 10px;
+   
+ 
+}
+.psw{
+  float: right;
+
+}
+.psw:hover{
+  background-color: red;
+}

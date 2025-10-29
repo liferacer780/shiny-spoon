@@ -1,0 +1,213 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    overflow-x: hidden;
+}
+
+html, body {
+    overflow-y: hidden;
+}
+
+.houses {
+    width: 100vw;
+    position: absolute;
+
+}
+
+.plane {
+   width: 15%;
+   position: absolute;
+    z-index: 1000;
+    top: 30px;
+    left: 130px;
+    animation: plane 10s linear infinite forwards;
+}
+
+@keyframes plane {
+    0% {transform: translate(1500px);}
+    100% {transform: translate(-400px);}
+}
+.copter{
+   width: 10%;
+   position: absolute;
+    z-index: 1000;
+    top: 10px;
+    left: 130px;
+    animation: plane 20s linear infinite forwards; 
+}
+
+@keyframes chopper {
+    0% {transform: translate(1450px);}
+    100% {transform: translate(-550px);}
+}
+
+.road {
+   position: absolute;
+    top: 285px;
+    height: 195.111px;
+    width: 100%;
+    z-index:1000;
+}
+
+.grassh {
+    width: 100vw;
+    position: relative;
+    margin-top: 275px;
+    height: 1.5vh;
+    border: 3px solid rgb(88, 247, 88);
+    background-color: rgb(88, 247, 88);
+}
+
+.road2 {
+   position: absolute;
+    top: 530px;
+    height: 199.111px;
+    width: 100%;
+    z-index:1000;
+}
+.trek {
+    width: 100vw;
+    position: relative;
+    margin-top: 189px;
+    height: 1.5vh;
+    border: 30px solid rgb(53, 8, 8);
+    background-color: rgb(26, 14, 14);
+}
+
+.bikeman {
+    position: relative;
+    width: 110px;
+    z-index: 1000;
+    top: -397px;
+    animation: bike1 10s linear infinite forwards;
+}
+
+@keyframes bike1 {
+    0% {transform: translate(1450px);}
+    100% {transform: translate(-550px);}
+}
+.truck {
+    position: relative;
+    width: 200px;
+    top: -250px;
+    z-index: 1000;
+    animation: truck 10s linear infinite forwards;
+}
+
+@keyframes truck {
+    0% {transform: translate(1450px);}
+    100% {transform: translate(-550px);}
+}
+
+.left-taxi {
+    position: relative;
+    top: -380px;
+    width:150px;
+    z-index: 1000;
+    animation: taxi 10s linear infinite forwards;
+}
+
+@keyframes taxi {
+    0% {transform: translate(1450px);}
+    100% {transform: translate(-550px);}
+}
+.right-taxi {
+    position: relative;
+    width: 200px;
+    top: -45px;
+    z-index: 1000;
+    animation: bicycle 10s linear infinite forwards;
+}
+
+@keyframes taxi {
+    0% {transform: translate(1450px);}
+    100% {transform: translate(-550px);}
+}
+
+.sign {
+    position: relative;
+    width: 150;
+    z-index: 1000;
+    top: -225px;
+}.bicycleman {
+    position: relative;
+    width: 120px;
+    z-index: 1500;
+    margin-top: 0px;
+    margin-bottom: 20px;
+    animation: bicycle 10s linear infinite forwards;
+}
+
+@keyframes bicycle {
+    0% {transform: translate(-700px);}
+    100% {transform: translate(1500px);}
+}
+.light {
+    position: relative;
+    width:100px ;
+    z-index: 1000;
+    top: -265px;
+    left: 10px;
+}
+
+.light2 {
+    position: relative;
+    width: 100px;
+    z-index: 1000;
+    top: -265px;
+    left: -400px;
+}
+
+.light3 {
+     position: relative;
+    width: 100px;
+    z-index: 1000;
+    top: -413px;
+    right: -700px;
+   
+}
+
+.light4 {
+    position: relative;
+    width: 100px;
+    z-index: 1000;
+    top: -413px;
+    right: -350px;
+}
+
+.light5 {
+    position: relative;
+    width: 100px;
+    z-index: 1000;
+    top: -413px;
+    right: -0px;
+}
+
+.lambo {
+    position: relative;
+    width: 200px;
+    top: -150px;
+    z-index: 1000;
+    animation: bicycle 10s linear infinite forwards;
+}
+@keyframes lambo{
+    0% {transform: translate(-950px);}
+    100% {transform: translate(1400px);}
+}
+.bird {
+    position: relative;
+    width: 200px;
+    z-index: 1000;
+    /* border: 2px solid firebrick; */
+    top: -830px;
+    left:800px
+}
+
+.bird2 {
+    position: relative;
+    width: 200px;
+    /* border: 2px solid firebrick; */
+    top: -830px;
+    right: 300px;
+}

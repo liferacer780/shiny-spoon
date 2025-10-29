@@ -1,0 +1,93 @@
+*{
+/*background-image:url(./assets/images/spiderman1.jpg) ; */
+/* background-color: rgb(106, 98, 98); */
+background-size: 100% 100%;
+margin: 0;
+padding: 0;
+}
+.input{
+    font-size: larger;
+    font-weight: bolder;
+    color: rgba(16, 16, 16, 0.521);
+    font-size: 100%;
+   
+}
+.generaldiv{
+    display: flex;
+    flex-wrap: wrap;
+    padding: 10px;
+    flex-direction: row
+    
+    
+}
+
+    .signup{
+        background-color: rgb(154, 159, 22);
+        padding: 5px;
+        margin: 10px;
+        width: 20%;
+        height: 20%;
+    }
+    
+
+    .login {
+        background-color: yellow;
+        padding: 5px;
+        margin: 10px;
+          width: 20%;
+          height: 20%
+}
+    
+.div3{
+    background-color: yellow;
+        padding: 5px;
+        margin: 10px;
+          width: 20%;
+          height: 20%;
+
+}
+        
+.div4{
+    background-color: rgb(215, 206, 17);
+        padding: 5px;
+        margin: 10px;
+         width: 20%;
+         height: 20%;
+}
+.div5{
+    background-color: rgb(220, 220, 98);
+        padding: 5px;
+        margin: 10px;
+          width: 20%;
+          height:20%;
+}
+.div6{
+    background-color: rgb(220, 220, 98);
+        padding: 5px;
+        margin: 10px;
+         width: 20%;
+         height: 20%;
+}
+.div7{
+    background-color: rgb(220, 220, 98);
+        padding: 5px;
+        margin: 10px;
+         width: 20%;
+         height: 20%;
+}
+.div8{
+    background-color: rgb(220, 220, 98);
+        padding: 5px;
+        margin: 10px;
+          width: 20%;
+          height: 20%;
+}
+.nav{
+    color: rgb(222, 181, 118);
+    background-color: rgb(24, 23, 23);
+    font-weight: 700;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 1em;
+   
+    
+}

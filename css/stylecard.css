@@ -1,0 +1,126 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background: #f2f2f2;
+}
+
+.card {
+  width: 320px;
+  background-color:#fff;
+  border-radius: 15px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+  text-align: center;
+}
+
+.top {
+  background-color: #135ace;
+  padding: 30px 0;
+  position: relative;
+}
+
+.profile-imgage{
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  border: 4px solid #fff;
+  position: absolute;
+  bottom:-60px;
+  left:50%;
+  transform: translatex(-50%);
+ 
+
+}
+
+.info {
+  padding: 60px 20px 20px;
+}
+
+.info h2 {
+  font-size: 20px;
+  font-weight: 600;
+}
+
+.info p {
+  color: #777;
+  font-size: 14px;
+  margin-bottom: 15px;
+}
+
+.social-icons {
+  margin: 15px 0;
+}
+
+.social-icons a {
+  margin: 0 8px;
+  color: #3b82f6;
+  font-size: 18px;
+  transition: 0.3s;;
+}
+
+.social-icons a:hover {
+  color: #1d4ed8;
+}
+
+.buttons {
+  margin: 15px 0;
+}
+
+button {
+  border: none;
+  outline: none;
+  padding: 8px 18px;
+  border-radius: 25px;
+  font-size: 14px;
+  cursor: pointer;
+  margin: 5px;
+  transition: 0.3s;
+}
+
+.subscribe {
+  background: #3b82f6;
+  color: #fff;
+}
+
+.subscribe:hover {
+  background: #2563eb;
+}
+
+.message {
+  background: #e5e7eb;
+  color: #333;
+}
+
+.message:hover {
+  background: #d1d5db;
+}
+
+.stats {
+  display: flex;
+  justify-content: space-around;
+  margin-top: 20px;
+  font-size: 14px;
+  color: #555;
+}
+
+.stats div {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.stats i {
+  font-size: 16px;
+  color: #3b82f6;
+}
+
